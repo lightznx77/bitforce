@@ -1,0 +1,15 @@
+[package]
+name = "victory-diagnostics"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { workspace = true }
+tracing = { workspace = true }
+victory-core = { workspace = true }
+victory-mem = { workspace = true }
+victory-vram = { workspace = true }
+victory-shader = { workspace = true }
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,20 @@
+[package]
+name = "victory"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true, features = ["derive"] }
+tracing = { workspace = true }
+victory-core = { workspace = true }
+victory-mem = { workspace = true }
+victory-vram = { workspace = true }
+victory-gpu = { workspace = true }
+victory-render = { workspace = true }
+victory-diagnostics = { workspace = true }
+victory-shader = { workspace = true }
+
+[[bin]]
+name = "victory"
+path = "src/main.rs"

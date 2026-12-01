@@ -1,0 +1,30 @@
+# Rust
+/target/
+**/*.rs.bak
+Cargo.lock
+
+# Debug / release artifacts
+*.exe
+*.pdb
+*.dll
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+victory.log
+
+# Cache / data dirs (created at runtime)
+cache/
+data/
+logs/
+shader_cache/
+pipeline_cache/
